@@ -1,0 +1,4 @@
+node_modules/
+backend/uploads/
+backend/assets.db
+.env
